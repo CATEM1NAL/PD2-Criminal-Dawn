@@ -276,6 +276,8 @@ bm_menu_dlc_locked : "Noch nicht freigeschaltet!"
 bm_global_value_mxm_unlock : "Noch nicht freigeschaltet!"
 bm_wpn_gre_electric_unlock : "Noch nicht freigeschaltet!"
 bm_wpn_money_event_ended : "Noch nicht freigeschaltet!"
+bm_global_value_xm26_unlock : "Noch nicht freigeschaltet!"
+
 bm_global_value_gage_pack_jobs_unlock : "Benötigt das Gage Mod Courier DLC um freigeschaltet zu werden"
 
 # Upgrade Requirements

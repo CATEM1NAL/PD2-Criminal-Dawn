@@ -1,6 +1,6 @@
 Global.CrimDawn.tables.weapons = {
 
-  primaries = { "akm_gold", "ak5", "ak74", "akm", "aug", "g36", "komodo", "m16", "new_m14", "new_m4",
+  primaries = { "akm_gold", "ak5", "ak74", "akm", "aug", "g36", "komodo", "m16", "new_m14", "new_m4", "perry",
                 "ching", "b682", "spas12", "huntsman", "r870", "saiga", "par", "bessy", "elastic", "shuno" },
   
   akimbos = { "x_2006m", "x_c96", "x_chinchilla", "x_g18c", "x_hs2000", "x_legacy", "x_pl14", "x_rage",
@@ -19,7 +19,7 @@ Global.CrimDawn.tables.weapons = {
             "cutters", "fear", "funder_strike", "hauteur", "push", "sap", "aziz", "happy", "spoon",
             "piggy_hammer", "brass_knuckles", "bonk", "bonk2" },
 
-  throwables = { "dada_com", "fir_com", "frag_com", "concussion", "xmas_snowball" }
+  throwables = { "dada_com", "fir_com", "frag_com", "concussion", "xmas_snowball", "no69" }
 }
 
 Global.CrimDawn.tables.WeaponIDToName = {

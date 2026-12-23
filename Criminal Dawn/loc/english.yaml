@@ -6,7 +6,7 @@ crimdawn_init_multiworld_title : "Load Client Data"
 crimdawn_init_multiworld_desc : "Set up the needed data to play Criminal Dawn."
 crimdawn_first_run_title : "A New Criminal Dawn"
 crimdawn_new_run_title : "A $ORDINAL Criminal Dawn"
-crimdawn_start_run_desc : "Bring as much chaos to the streets of D.C. as you can within the time limit.",
+crimdawn_start_run_desc : "Bring as much chaos to the streets of D.C. as you can within the time limit."
 crimdawn_play_next_title : "$ORDINAL Criminal Dawn $HEIST_NUM"
 crimdawn_play_next_desc : "$CLOCK $TIME minutes remaining."
 crimdawn_play_inf_desc : "No time limit!"
@@ -216,7 +216,7 @@ crimdawn_ponr_rare74: "Someone will die in" # PAYDAY 3, Touch The Sky
 crimdawn_ponr_rare75: "Psync failed in" # Somnium Files
 crimdawn_ponr_rare76: "Ragnarok crashes in" # Mega Man Zero 4
 crimdawn_ponr_rare77: "Time to collision:" # Mega Man X5
-crimdawn_ponr_rare78: "0.7.0 is released in" # Archipelago 0.7.0 has yet to be released
+crimdawn_ponr_rare78: "apworld update in" # Archipelago 0.7.0 has yet to be released
 crimdawn_ponr_rare79: "Greatest heist of all" # Classic Bain line
 crimdawn_ponr_rare80: "Safe house found in"
 crimdawn_ponr_rare81: "Triforce stolen in" # Legend of Zelda
@@ -273,6 +273,8 @@ bm_menu_dlc_locked : "This item is locked!"
 bm_global_value_mxm_unlock : "This item is locked!"
 bm_wpn_gre_electric_unlock : "This item is locked!"
 bm_wpn_money_event_ended : "This item is locked!"
+bm_global_value_xm26_unlock : "This item is locked!"
+
 bm_global_value_gage_pack_jobs_unlock : "Buy the Gage Mod Courier DLC to unlock!"
 
 # Upgrade Requirements
